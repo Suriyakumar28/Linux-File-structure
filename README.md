@@ -1,4 +1,4 @@
-# Linux-File-structure
+ # Linux-File-structure
 **Directory Usage**
 /	           The root of the virtual directory. Normally, no files are placed here
 /bin	        The binary directory, where many GNU user‐level utilities are stored
